@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Hi, I'm Thisum — AI Undergraduate · Software Development · Aspiring Cinematographer" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Hi, I'm Thisum — AI Undergraduate · Software Development · Cinematography Enthusiast" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00FFFF&center=true&vCenter=true&width=550&lines=AI+Undergraduate+%F0%9F%A4%96;Cinematography+Enthusiast+%F0%9F%8E%AC;Music+Enthusiast+%F0%9F%8E%B8%F0%9F%A5%81" alt="Typing SVG" />
 </div>
@@ -86,19 +86,19 @@ I'm **Thisum** — an AI undergraduate interested in software development, artif
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="42" />
   </a>
   &nbsp;
-  <a href="https://github.com/thisum-gamage" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Github.svg" alt="GitHub" width="42" />
+  <!-- <a href="https://github.com/thisum-gamage" target="_blank">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Github.svg" alt="GitHub" width="45" />
   </a>
-  &nbsp; 
+  &nbsp;  -->
   <a href="https://www.facebook.com/share/1DTb1owVBq/" target="_blank"> 
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Facebook.svg" alt="Facebook" width="42" /> 
   </a> 
   &nbsp; 
-  <a href="https://www.instagram.com/thisum_gamage?stkn=eXE0eGZ2ZzAzd3B6" target="_blank"> 
+  <a href="https://www.instagram.com/thisum_gamage" target="_blank"> 
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Instagram.svg" alt="Instagram" width="42" /> 
   </a> 
   &nbsp; 
-  <a href="https://youtube.com/@thisumgamage?si=BEPur5A0-hCLCg6Q" target="_blank"> 
+  <a href="https://youtube.com/@thisumgamage" target="_blank"> 
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Youtube.svg" alt="YouTube" width="42" /> 
 </a>
 </p>
