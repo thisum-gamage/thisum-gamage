@@ -30,31 +30,50 @@ jobs:
 
           glass_defs = '''<defs>
             <linearGradient id="lgBg" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#0B0D18"/>
-              <stop offset="50%" stop-color="#11162B"/>
-              <stop offset="100%" stop-color="#0D0A1A"/>
+              <stop offset="0%" stop-color="#0B0F1D"/>
+              <stop offset="50%" stop-color="#12182E"/>
+              <stop offset="100%" stop-color="#16102B"/>
             </linearGradient>
+            <radialGradient id="lgGlowBlue" cx="15%" cy="15%" r="65%">
+              <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+              <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="lgGlowPurple" cx="85%" cy="85%" r="65%">
+              <stop offset="0%" stop-color="#A855F7" stop-opacity="0.25"/>
+              <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+            </radialGradient>
             <linearGradient id="lgRim" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
-              <stop offset="40%" stop-color="#6FA8FF" stop-opacity="0.18"/>
-              <stop offset="80%" stop-color="#B58BFF" stop-opacity="0.25"/>
-              <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+              <stop offset="35%" stop-color="#93C5FD" stop-opacity="0.22"/>
+              <stop offset="70%" stop-color="#D8B4FE" stop-opacity="0.28"/>
+              <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.45"/>
             </linearGradient>
           </defs>'''
 
           for path in glob.glob("profile-summary-card-output/nightowl/*.svg"):
               with open(path, "r", encoding="utf-8") as f:
                   svg = f.read()
-              if 'id="lgBg"' not in svg:
-                  svg = re.sub(r'(<svg[^>]*>)', r'\1\n' + glass_defs, svg, count=1)
-                  svg = re.sub(
-                      r'<rect([^>]*?)fill="#011627"([^>]*?)/>',
-                      r'<rect\1rx="18" ry="18" fill="url(#lgBg)" stroke="url(#lgRim)" stroke-width="1.2"\2/>',
-                      svg,
-                      count=1
+                  
+              svg = re.sub(r'<defs>.*?</defs>', '', svg, flags=re.DOTALL)
+
+              svg = re.sub(r'(<svg[^>]*>)', r'\1\n' + glass_defs, svg, count=1)
+
+              def replace_bg(match):
+                  tag = match.group(0)
+                  w = re.search(r'width="([^"]+)"', tag)
+                  h = re.search(r'height="([^"]+)"', tag)
+                  width = w.group(1) if w else "100%"
+                  height = h.group(1) if h else "100%"
+                  return (
+                      f'<rect x="0.75" y="0.75" rx="16" ry="16" width="{width}" height="{height}" fill="url(#lgBg)"/>\n'
+                      f'  <rect x="0.75" y="0.75" rx="16" ry="16" width="{width}" height="{height}" fill="url(#lgGlowBlue)"/>\n'
+                      f'  <rect x="0.75" y="0.75" rx="16" ry="16" width="{width}" height="{height}" fill="url(#lgGlowPurple)" stroke="url(#lgRim)" stroke-width="1.3"/>'
                   )
-                  with open(path, "w", encoding="utf-8") as f:
-                      f.write(svg)
+
+              svg = re.sub(r'<rect\b[^>]*?>', replace_bg, svg, count=1)
+
+              with open(path, "w", encoding="utf-8") as f:
+                  f.write(svg)
           EOF
 
       - name: Commit Glass UI changes
