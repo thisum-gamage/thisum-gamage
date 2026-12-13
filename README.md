@@ -86,10 +86,6 @@ I'm **Thisum** — an AI undergraduate interested in software development, artif
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="42" />
   </a>
   &nbsp;
-  <!-- <a href="https://github.com/thisum-gamage" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Github.svg" alt="GitHub" width="45" />
-  </a>
-  &nbsp;  -->
   <a href="https://www.facebook.com/share/1DTb1owVBq/" target="_blank"> 
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Facebook.svg" alt="Facebook" width="42" /> 
   </a> 
