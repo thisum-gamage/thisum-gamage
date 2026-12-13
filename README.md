@@ -50,29 +50,18 @@ I'm **Thisum** — an AI undergraduate interested in software development, artif
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=thisum-gamage&show_icons=true&count_private=true&include_all_commits=true&cache_seconds=7200&theme=nightowl&border_radius=10" alt="GitHub Stats" />
+  <img src="./profile-summary-card-output/nightowl/0-profile-details.svg" alt="Profile Details" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=thisum-gamage&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" width="60%" />
-</p>
-
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=thisum-gamage&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="GitHub Trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thisum-gamage&theme=nightowl&radius=10" alt="Activity Graph" />
-</p>
-
-<p align="center">
- <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=thisum-gamage&langs_count=8&layout=compact&cache_seconds=1&theme=nightowl&border_radius=10" alt="Top Languages" />
+  <img src="./profile-summary-card-output/nightowl/3-stats.svg" alt="GitHub Stats" width="49%" />
+  <img src="./profile-summary-card-output/nightowl/2-most-commit-language.svg" alt="Top Languages" width="49%" />
 </p>
 
 <div align="center">
-<a href="https://komarev.com/ghpvc/?username=thisum-gamage">
-  <img src="https://komarev.com/ghpvc/?username=thisum-gamage&label=Profile%20Views&color=00FFFF&style=flat-square" alt="Profile Views" />
-</a>
+  <a href="https://komarev.com/ghpvc/?username=thisum-gamage">
+    <img src="https://komarev.com/ghpvc/?username=thisum-gamage&label=Profile%20Views&color=00FFFF&style=flat-square" alt="Profile Views" />
+  </a>
 </div>
 
 ## 🔗 Connect with Me
