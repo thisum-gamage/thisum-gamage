@@ -36,13 +36,11 @@ jobs:
               root = tree.getroot()
               ns = "{http://www.w3.org/2000/svg}"
 
-              # <defs> එකක් තියෙනවා නම් ගන්න, නැත්නම් අලුතින් හදන්න
               defs = root.find(f"{ns}defs")
               if defs is None:
                   defs = ET.Element(f"{ns}defs")
                   root.insert(0, defs)
 
-              # Apple Liquid Glass Gradients එකතු කරන්න
               defs_xml = '''<svg xmlns="http://www.w3.org/2000/svg">
                 <linearGradient id="lgBg" x1="0%" y1="0%" x2="100%" y2="100%">
                   <stop offset="0%" stop-color="#0B0F1D"/>
@@ -50,11 +48,11 @@ jobs:
                   <stop offset="100%" stop-color="#16102B"/>
                 </linearGradient>
                 <radialGradient id="lgGlowBlue" cx="15%" cy="15%" r="65%">
-                  <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.30"/>
+                  <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.32"/>
                   <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
                 </radialGradient>
                 <radialGradient id="lgGlowPurple" cx="85%" cy="85%" r="65%">
-                  <stop offset="0%" stop-color="#A855F7" stop-opacity="0.28"/>
+                  <stop offset="0%" stop-color="#A855F7" stop-opacity="0.30"/>
                   <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
                 </radialGradient>
                 <linearGradient id="lgRim" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -64,39 +62,34 @@ jobs:
                   <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.50"/>
                 </linearGradient>
               </svg>'''
-              extra_defs = ET.fromstring(defs_xml)
-              for elem in list(extra_defs):
+              for elem in list(ET.fromstring(defs_xml)):
                   defs.append(elem)
 
-              # Main background <rect> එක හොයාගෙන Glass UI එකට හරවන්න
-              children = list(root)
-              for idx, child in enumerate(children):
+              for idx, child in enumerate(list(root)):
                   if child.tag == f"{ns}rect":
-                      w = float(child.get("width", "500")) - 2
-                      h = float(child.get("height", "200")) - 2
+                      w = child.get("width", "100%")
+                      h = child.get("height", "100%")
 
-                      child.set("x", "1")
-                      child.set("y", "1")
                       child.set("rx", "16")
                       child.set("ry", "16")
-                      child.set("width", str(w))
-                      child.set("height", str(h))
                       child.set("fill", "url(#lgBg)")
-                      if "stroke" in child.attrib:
-                          del child.attrib["stroke"]
+                      child.attrib.pop("stroke", None)
 
-                      # Blue & Purple Glow + Glass Border layers එකතු කරන්න
                       glow_blue = ET.Element(f"{ns}rect", {
-                          "x": "1", "y": "1", "rx": "16", "ry": "16",
-                          "width": str(w), "height": str(h),
+                          "x": child.get("x", "0"),
+                          "y": child.get("y", "0"),
+                          "rx": "16", "ry": "16",
+                          "width": w, "height": h,
                           "fill": "url(#lgGlowBlue)"
                       })
                       glow_purple = ET.Element(f"{ns}rect", {
-                          "x": "1", "y": "1", "rx": "16", "ry": "16",
-                          "width": str(w), "height": str(h),
+                          "x": child.get("x", "0"),
+                          "y": child.get("y", "0"),
+                          "rx": "16", "ry": "16",
+                          "width": w, "height": h,
                           "fill": "url(#lgGlowPurple)",
                           "stroke": "url(#lgRim)",
-                          "stroke-width": "1.4"
+                          "stroke-width": "1.5"
                       })
                       root.insert(idx + 1, glow_blue)
                       root.insert(idx + 2, glow_purple)
