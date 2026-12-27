@@ -61,15 +61,15 @@ I'm **Thisum** - an AI undergraduate interested in software development, artific
   <img src="https://streak-stats.demolab.com?user=thisum-gamage&background=0d111700&border=1f2937&ring=00a8ff&fire=00ffff&currStreakLabel=00d2ff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&border_radius=12" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/thisum-gamage/thisum-gamage/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake eating my contributions"/>
+</p>
+
 <div align="center">
   <a href="https://komarev.com/ghpvc/?username=thisum-gamage">
     <img src="https://komarev.com/ghpvc/?username=thisum-gamage&label=PROFILE%20VIEWS&color=00a8ff&style=for-the-badge" alt="Profile Views" />
   </a>
 </div>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/thisum-gamage/thisum-gamage/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake eating my contributions"/>
-</p>
 
 ## 🔗 Connect with Me
 
