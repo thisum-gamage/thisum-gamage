@@ -50,17 +50,20 @@ I'm **Thisum** - an AI undergraduate interested in software development, artific
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="./profile-summary-card-output/transparent/3-stats.svg" alt="GitHub Stats" width="49%" />
-  <img src="./profile-summary-card-output/transparent/2-most-commit-language.svg" alt="Top Languages" width="49%" />
+  <img src="./profile-summary-card-output/transparent/3-stats.svg" alt="GitHub Stats" width="48%" />
+   
+  <img src="./profile-summary-card-output/transparent/2-most-commit-language.svg" alt="Top Languages" width="48%" />
 </p>
 
+<br/>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=thisum-gamage&background=0d1117&border=1f2937&ring=00ffff&fire=00ffff&currStreakLabel=00ffff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=thisum-gamage&background=0d111700&border=1f2937&ring=00a8ff&fire=00ffff&currStreakLabel=00d2ff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&border_radius=12" alt="GitHub Streak" />
 </p>
 
 <div align="center">
   <a href="https://komarev.com/ghpvc/?username=thisum-gamage">
-    <img src="https://komarev.com/ghpvc/?username=thisum-gamage&label=Profile%20Views&color=00FFFF&style=flat-square" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=thisum-gamage&label=PROFILE%20VIEWS&color=00a8ff&style=for-the-badge" alt="Profile Views" />
   </a>
 </div>
 
