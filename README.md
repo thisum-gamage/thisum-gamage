@@ -7,7 +7,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm **Thisum** — an AI undergraduate interested in software development, artificial intelligence, and visual storytelling. I enjoy building practical software projects while developing my skills in cinematography and filmmaking.
+I'm **Thisum** - an AI undergraduate interested in software development, artificial intelligence, and visual storytelling. I enjoy building practical software projects while developing my skills in cinematography and filmmaking.
 
 ## 🛠️ Languages & Tools
 
@@ -50,12 +50,12 @@ I'm **Thisum** — an AI undergraduate interested in software development, artif
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="./profile-summary-card-output/nightowl/0-profile-details.svg" alt="Profile Details" width="100%" />
+  <img src="./profile-summary-card-output/transparent/3-stats.svg" alt="GitHub Stats" width="49%" />
+  <img src="./profile-summary-card-output/transparent/2-most-commit-language.svg" alt="Top Languages" width="49%" />
 </p>
 
 <p align="center">
-  <img src="./profile-summary-card-output/nightowl/3-stats.svg" alt="GitHub Stats" width="49%" />
-  <img src="./profile-summary-card-output/nightowl/2-most-commit-language.svg" alt="Top Languages" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=thisum-gamage&background=0d1117&border=1f2937&ring=00ffff&fire=00ffff&currStreakLabel=00ffff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
 </p>
 
 <div align="center">
