@@ -91,10 +91,6 @@ I'm **Thisum** - an AI undergraduate interested in software development, artific
 </a>
 </p>
 
-## 💬 Quote
-
-> _Stay Happy_ 🎯
-
 <div align="center">
 
 <p align="center">
@@ -103,6 +99,6 @@ I'm **Thisum** - an AI undergraduate interested in software development, artific
 
 <br/>
 
-⭐ **If you find my work helpful, drop a star — it means the world!** ⭐
+⭐ **If you find my work helpful, drop a star - it means the world!** ⭐
 
 </div>
