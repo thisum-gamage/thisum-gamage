@@ -71,8 +71,6 @@ I'm **Thisum** - an AI undergraduate interested in software development, artific
   <img src="https://raw.githubusercontent.com/thisum-gamage/thisum-gamage/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake eating my contributions"/>
 </p>
 
-<br/>
-
 ## 🔗 Connect with Me
 
 <p align="center">
