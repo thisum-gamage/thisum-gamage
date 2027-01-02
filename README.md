@@ -9,42 +9,16 @@
 
 I'm **Thisum** - an AI undergraduate interested in software development, artificial intelligence, and visual storytelling. I enjoy building practical software projects while developing my skills in cinematography and filmmaking.
 
-## 🛠️ Languages & Tools
-
-> ### 💬 Programming Languages
+## 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48"/>
-&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="48"/> 
-&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45"/>
+  <img src="https://skillicons.dev/icons?i=py,cpp,html,css,js,fastapi,supabase,sqlite,git,githubactions&perline=10&theme=dark" alt="My Tech Stack" />
 </p>
 
-> ### 🌐 Front-End
-
 <p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48"/>
-&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" />
-</p>
-
-<!-- > ### ⚙️ Backend -->
-
-<!-- > ### 🗄️ Databases -->
-
-> ### 🧰 Dev Tools
-
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" />
-  &nbsp;
-  <img src="https://www.svgrepo.com/show/452129/vs-code.svg" alt="VS Code" width="50" />
-</p>
-
-> ### 🎬 Creative Tools
-
-<p align="center">
-  <img src="https://www.svgrepo.com/show/452145/adobe-lightroom.svg" alt="Lightroom" width="60" />
+  <img src="https://img.shields.io/badge/GENERATIVE_AI-0077b6?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/CINEMATOGRAPHY-00b4d8?style=for-the-badge&logo=youtube&logoColor=white" alt="Cinematography" />
+  <img src="https://img.shields.io/badge/LIGHTROOM-1e293b?style=for-the-badge&logo=adobelightroom&logoColor=00ffff" alt="Adobe Lightroom" />
 </p>
 
 ## 📊 GitHub Stats
